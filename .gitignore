@@ -1,0 +1,5 @@
+venv/
+DB-A.db
+DB-B.db
+__pycache__/
+*.pyc
